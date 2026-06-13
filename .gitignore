@@ -1,0 +1,24 @@
+# ── Planning / internal docs — NOT part of the deliverable ──
+PLAN.md
+ASSIGNMENT.md
+
+# ── Dependencies ──
+node_modules/
+agent-server/node_modules/
+
+# ── Next.js build output ──
+/.next/
+/out/
+next-env.d.ts
+
+# ── Compiled agent-server (rebuilt from source via Docker/tsc) ──
+agent-server/dist/
+
+# ── Misc ──
+.DS_Store
+*.log
+npm-debug.log*
+.env*
+!.env.example
+/coverage
+*.tsbuildinfo
